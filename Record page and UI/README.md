@@ -5,8 +5,8 @@ Database: store_db (table: products)
 
 ## Members and roles
 - Cyreen: UPDATE and database connection
-- [Name]: DELETE
-- [Name]: READ page, UI, documentation and testing
+- Ramos: DELETE
+- Zamudio: READ page, UI, documentation and testing
 
 ## Setup
 1. Copy the folder to C:\xampp\htdocs\store-inventory
